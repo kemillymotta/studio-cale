@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+     <meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <meta name="theme-color" content="#393a17">
+     <meta name="description"
+          content="Conheça o Studio Calê, no Gonzaga em Santos. Serviços de cabelos e unhas, profissionais e solicitação de agendamento pelo WhatsApp.">
+     <title>Studio Calê — Beleza e bem-estar em Santos</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <div class="top">
+          <div class="wrap top-inner">
+               <a href="#conteudo">Pular para o conteúdo</a>
+               <button id="access-toggle" type="button" aria-expanded="false"
+                    aria-controls="access-panel">Acessibilidade <span aria-hidden="true">＋</span>
+               </button>
+          </div>
+     </div>
+     <div id="access-panel" class="access-panel" hidden>
+          <div class="wrap">
+               <h2 class="inline-layout-1" tabindex="0">Sua forma de navegar</h2>
+               <div class="access-grid">
+                    <fieldset>
+                         <legend>Tamanho do texto</legend>
+                         <div class="control-row">
+                              <button id="smaller" aria-label="Diminuir tamanho do texto">A−</button>
+                              <output id="text-size" aria-live="polite">100%</output>
+                              <button id="larger" aria-label="Aumentar tamanho do texto">A+</button>
+                         </div>
+                         <p class="small" tabindex="0">Você também pode usar o zoom do navegador.</p>
+                    </fieldset>
+                    <fieldset>
+                         <legend>Leitura e contraste</legend>
+                         <label class="check">
+                              <input id="contrast" type="checkbox"> Alto contraste</label>
+                         <label class="check">
+                              <input id="readable" type="checkbox"> Fonte legível</label>
+                         <label class="check">
+                              <input id="motion" type="checkbox"> Desativar animações</label>
+                    </fieldset>
+                    <fieldset>
+                         <legend>Adaptação de cores</legend>
+                         <label class="check">
+                              <input type="radio" name="palette" value="default" checked> Padrão da marca</label>
+                         <label class="check">
+                              <input type="radio" name="palette" value="protanopia"> Protanopia</label>
+                         <label class="check">
+                              <input type="radio" name="palette" value="deuteranopia"> Deuteranopia</label>
+                         <label class="check">
+                              <input type="radio" name="palette" value="tritanopia"> Tritanopia</label>
+                    </fieldset>
+               </div>
+               <p class="small" tabindex="0">As adaptações mudam a interface e preservam as fotos. Alto contraste tem
+                    prioridade sobre a paleta selecionada.</p>
+               <div class="access-actions">
+                    <button id="libras">Abrir VLibras</button>
+                    <button id="reset">Restaurar padrão</button>
+                    <button id="access-close">Fechar acessibilidade</button>
+               </div>
+               <p id="libras-status" role="status" class="small">
+               </p>
+          </div>
+     </div>
+     <header class="header" id="inicio">
+          <nav class="wrap navrow" aria-label="Navegação principal">
+               <a class="brand-lockup" href="#inicio" aria-label="Studio Calê — início">
+                    <img class="logo" src="images/logo-ink.png" alt="Studio Calê — Beleza e Bem-estar" width="440"
+                         height="155">
+               </a>
+               <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span
+                         aria-hidden="true">☰</span>
+               </button>
+               <ul id="navigation" class="navlinks">
+                    <li>
+                         <a href="#sobre">Sobre</a>
+                    </li>
+                    <li>
+                         <a href="#servicos">Serviços</a>
+                    </li>
+                    <li>
+                         <a href="#profissionais">Profissionais</a>
+                    </li>
+                    <li>
+                         <a href="#galeria">Galeria</a>
+                    </li>
+                    <li>
+                         <a href="#contato">Como chegar</a>
+                    </li>
+               </ul>
+          </nav>
+     </header>
+     <main id="conteudo" tabindex="-1">
+          <section class="hero" aria-labelledby="hero-title">
+               <span class="hero-wave" aria-hidden="true">
+               </span>
+               <div class="wrap">
+                    <div class="hero-grid">
+                         <div class="hero-copy">
+                              <p class="eyebrow" tabindex="0">Studio Calê · Gonzaga, Santos</p>
+                              <h1 id="hero-title" tabindex="0"><span class="line"><span style="--l:0">Beleza e
+                                             bem-estar</span></span> <span class="line"><span style="--l:1">em cada
+                                             <em>detalhe</em></span></span></h1>
+                              <p tabindex="0">Beleza vai além da aparência. É autoestima, cuidado e bem-estar. Conheça
+                                   um espaço para valorizar sua individualidade, dos cabelos às unhas.</p>
+                              <a class="btn" href="#servicos">Conhecer serviços <span aria-hidden="true">↗</span>
+                              </a>
+                              <div class="tagline">
+                                   <span tabindex="0">Cuidado personalizado</span>
+                                   <span tabindex="0">Beleza do seu jeito</span>
+                              </div>
+                         </div>
+                         <div class="hero-visual">
+                              <div class="hero-art" aria-hidden="true"><span class="a1"></span><span
+                                        class="a2"></span><span class="a3"></span></div><img class="hero-photo"
+                                   src="images/hero.webp"
+                                   alt="Sala de atendimento do Studio Calê com lavatório, poltrona marrom e espelho iluminado."
+                                   width="1000" height="1250" fetchpriority="high" tabindex="0"><img
+                                   class="brand-flower hero-flower" src="images/flower.png" alt="" aria-hidden="true">
+                         </div>
+                    </div>
+               </div>
+          </section>
+          <section class="about" id="sobre" aria-labelledby="about-title">
+               <img class="brand-flower" src="images/flower.png" alt="" aria-hidden="true" loading="lazy">
+               <div class="wrap two-col">
+                    <img class="about-photo" src="images/about.webp"
+                         alt="Área de atendimento com cadeira marrom, espelho em arco iluminado e lavatório ao lado."
+                         width="900" height="950" loading="lazy" data-reveal="arch" tabindex="0">
+                    <div data-reveal>
+                         <p class="eyebrow" tabindex="0">Sobre o Studio Calê</p>
+                         <h2 id="about-title" tabindex="0">Beleza, cuidado<br>e bem-estar para você</h2>
+                         <p tabindex="0">Beleza e bem-estar se encontram nos detalhes: no cuidado com os cabelos, nas
+                              unhas e no tempo dedicado a você.</p>
+                         <p tabindex="0">No Gonzaga, em Santos, o Studio Calê reúne profissionais com diferentes
+                              especialidades para você conhecer e escolher seu atendimento.</p>
+                         <a href="#espaco">Conheça nosso espaço <span aria-hidden="true">↗</span>
+                         </a>
+                    </div>
+               </div>
+          </section>
+          <section id="servicos" aria-labelledby="services-title">
+               <div class="wrap">
+                    <div class="section-head" data-reveal>
+                         <div>
+                              <p class="eyebrow" tabindex="0">Nossos serviços</p>
+                              <h2 id="services-title" tabindex="0">Cuidado completo para sua beleza</h2>
+                         </div>
+                         <p tabindex="0">Explore os serviços e conheça as especialidades de cada profissional.</p>
+                    </div>
+                    <div class="services-grid">
+                         <article class="service-group" data-reveal style="--i:0">
+                              <div class="service-symbol" aria-hidden="true">
+                                   <img class="brand-flower" src="images/flower.png" alt="" aria-hidden="true"
+                                        loading="lazy">
+                              </div>
+                              <h3 tabindex="0">Cabelos</h3>
+                              <ul class="service-list" tabindex="0">
+                                   <li>Corte de cabelo personalizado</li>
+                                   <li>Corte para cabelos cacheados, ondulados e crespos</li>
+                                   <li>Coloração para cobertura de brancos</li>
+                                   <li>Coloração fantasia</li>
+                                   <li>Coloração fantasia pastel</li>
+                                   <li>Mechas</li>
+                                   <li>Mechas iluminadas</li>
+                                   <li>Tratamento dos fios</li>
+                                   <li>Detox — peeling capilar</li>
+                                   <li>Escova</li>
+                                   <li>Correção de cor</li>
+                              </ul>
+                         </article>
+                         <article class="service-group nails" data-reveal style="--i:1">
+                              <div class="service-symbol" aria-hidden="true">
+                                   <img class="brand-flower" src="images/flower.png" alt="" aria-hidden="true"
+                                        loading="lazy">
+                              </div>
+                              <h3 tabindex="0">Unhas</h3>
+                              <ul class="service-list" tabindex="0">
+                                   <li>Manicure</li>
+                                   <li>Pedicure</li>
+                                   <li>Alongamento em fibra de vidro</li>
+                                   <li>Alongamento em molde F1</li>
+                                   <li>Banho de gel</li>
+                                   <li>Esmaltação em gel / blindagem</li>
+                              </ul>
+                              <p class="note" tabindex="0">Consulte o Studio Calê sobre os procedimentos disponíveis e
+                                   os valores.</p>
+                         </article>
+                    </div>
+               </div>
+          </section>
+          <section id="profissionais" class="team" aria-labelledby="team-title">
+               <div class="wrap">
+                    <div class="section-head" data-reveal>
+                         <div>
+                              <p class="eyebrow" tabindex="0">Nossas profissionais</p>
+                              <h2 id="team-title" tabindex="0">Especialistas em realçar o que te faz única</h2>
+                         </div>
+                         <p tabindex="0">Cada especialista cuida de uma área. Fale com a gente no WhatsApp para encontrar o melhor horário para você.</p>
+                    </div>
+                    <div class="team-grid">
+                         <article class="person" data-reveal>
+                              <img class="arch" src="images/therapist.webp" alt="Roseli, com cabelo escuro e blazer listrado." width="300" height="400" loading="lazy">
+                              <h3>Roseli</h3>
+                              <p class="role">Proprietária e terapeuta capilar</p>
+                         </article>
+                         <article class="person" data-reveal style="--i:0">
+                              <img class="arch" src="images/color.webp" alt="Stela Frias. Cabelo preto e vermelho com franja curta." width="300" height="400" loading="lazy">
+                              <h3>Stela Frias</h3>
+                              <p class="role">Cabeleireira</p>
+                         </article>
+                         <article class="person" data-reveal style="--i:1">
+                              <img class="arch" src="images/curly.webp" alt="Dani Custódio. Cabelo cacheado com volume." width="300" height="400" loading="lazy">
+                              <h3>Dani Custódio</h3>
+                              <p class="role">Cabeleireira especialista em cabelos com curvatura</p>
+                         </article>
+                         <article class="person" data-reveal style="--i:2">
+                              <img class="arch" src="images/nail2.webp" alt="Isa Morais. Cabelo longo escuro e blusa roxa." width="300" height="400" loading="lazy">
+                              <h3>Isa Morais</h3>
+                              <p class="role">Nail designer</p>
+                         </article>
+                         <article class="person" data-reveal style="--i:3">
+                              <img class="arch" src="images/bea.webp" alt="Beatriz Xavier. Cabelo curto rosa e óculos." width="300" height="400" loading="lazy">
+                              <h3>Beatriz Xavier</h3>
+                              <p class="role">Nail designer</p>
+                         </article>
+                    </div>
+                    <div class="team-booking">
+                         <h3>Pronta para agendar?</h3>
+                         <button class="btn" type="button" id="open-booking" aria-haspopup="dialog" aria-controls="booking">                              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4.2 17.5a9 9 0 1 1 3 3L3 21.7z"/><path d="M8 7q-2 3 2 7t7 2l-2.5-2-1.4 1q-2.7-1.3-4-4l1-1.3L8.8 7z"/></svg>
+                              Agendar pelo WhatsApp
+                         </button>
+                         <p>Atendimento direto com a responsável pelo Studio Calê.</p>
+                    </div>
+               </div>
+          </section>
+          <section id="espaco" aria-labelledby="space-title">
+               <div class="wrap space-layout">
+                    <div data-reveal>
+                         <p class="eyebrow" tabindex="0">Conheça nosso espaço</p>
+                         <h2 id="space-title" tabindex="0">Um ambiente pensado para o seu bem-estar</h2>
+                    </div>
+                    <div class="space-grid">
+                         <figure data-reveal style="--i:0">
+                              <img src="images/space1.webp"
+                                   alt="Área de espera com duas poltronas claras e pequenas mesas redondas."
+                                   loading="lazy" width="600" height="400" tabindex="0">
+                              <figcaption tabindex="0">Um momento antes do seu cuidado.</figcaption>
+                         </figure>
+                         <figure data-reveal style="--i:1">
+                              <img src="images/space2.webp"
+                                   alt="Vista do salão com lavatório em primeiro plano e bancadas com espelhos ao fundo."
+                                   loading="lazy" width="600" height="400" tabindex="0">
+                              <figcaption tabindex="0">Nosso ambiente de atendimento.</figcaption>
+                         </figure>
+                         <figure data-reveal style="--i:2">
+                              <img src="images/space3.webp"
+                                   alt="Lavatório com poltrona marrom reclinada e cadeira de atendimento ao fundo."
+                                   loading="lazy" width="600" height="400" tabindex="0">
+                              <figcaption tabindex="0">Cuidado em cada detalhe.</figcaption>
+                         </figure>
+                    </div>
+               </div>
+          </section>
+          <section id="galeria" class="gallery" aria-labelledby="gallery-title">
+               <div class="wrap">
+                    <div class="section-head" data-reveal>
+                         <div>
+                              <p class="eyebrow" tabindex="0">Galeria de trabalhos</p>
+                              <h2 id="gallery-title" tabindex="0">Resultados, detalhes<br>e inspirações</h2>
+                         </div>
+                    </div>
+                    <div class="gallery-grid">
+                         <figure>
+                              <img src="images/galeria/unhas-frutas.webp" alt="Unhas longas com frutas, listras e detalhes azuis em relevo." loading="lazy">
+                              <figcaption>Unhas com frutas</figcaption>
+                         </figure>
+                         <figure>
+                              <img src="images/galeria/cabelo-azul.webp" alt="Cabelo longo azul-escuro, visto de costas, com corte em camadas." loading="lazy">
+                              <figcaption>Azul em camadas</figcaption>
+                         </figure>
+                         <figure>
+                              <img src="images/galeria/tortoise-nails.webp" alt="Unhas com estampa de casco de tartaruga. A montagem diz “você precisa provar as tortoise nails”." loading="lazy">
+                              <figcaption>Tortoise nails</figcaption>
+                         </figure>
+                         <figure>
+                              <img src="images/galeria/cabelo-vermelho.webp" alt="Cabelo curto vermelho com ondas, franja reta e raiz escura." loading="lazy">
+                              <figcaption>Vermelho com franja</figcaption>
+                         </figure>
+                         <figure>
+                              <img src="images/galeria/unhas-florais.webp" alt="Unhas com flores em relevo, pontas azuis e detalhes dourados." loading="lazy">
+                              <figcaption>Unhas florais</figcaption>
+                         </figure>
+                    </div>
+               </div>
+          </section>
+          <section id="contato" class="contact" aria-labelledby="contact-title">
+               <img class="brand-flower" src="images/flower.png" alt="" aria-hidden="true" loading="lazy">
+               <div class="wrap contact-grid" data-reveal>
+                    <div>
+                         <p class="eyebrow" tabindex="0">Localização</p>
+                         <h2 id="contact-title" tabindex="0">Vamos conversar?</h2>
+                         <address tabindex="0">Rua Othon Feliciano, 02<br>Sala 141 · <strong>1º andar</strong>
+                              <br>Gonzaga, Santos — SP<br>CEP 11060-010
+                         </address>
+                         <p class="inline-layout-2 small" tabindex="0">Consulte a disponibilidade de atendimento com a
+                              profissional.</p>
+                         <a class="btn outline"
+                              href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Othon%20Feliciano%202%20Gonzaga%20Santos%20SP%2011060-010"
+                              target="_blank" rel="noopener noreferrer">Como chegar <span aria-hidden="true">↗</span>
+                              <span class="sr-only"> — abre o Google Maps em nova aba</span>
+                         </a>
+                    </div>
+                    <div>
+                         <iframe class="map"
+                              title="Localização do Studio Calê na Rua Othon Feliciano, 02, Gonzaga, Santos"
+                              src="https://maps.google.com/maps?q=Rua%20Othon%20Feliciano%202%20Gonzaga%20Santos%20SP%2011060-010&output=embed"
+                              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                         </iframe>
+                         <p class="small" tabindex="0">Se o mapa não carregar, use o endereço e o link “Como chegar”.
+                         </p>
+                    </div>
+               </div>
+          </section>
+          <section class="faq" aria-labelledby="faq-title">
+               <div class="wrap">
+                    <p class="eyebrow" tabindex="0">Perguntas frequentes</p>
+                    <h2 id="faq-title" tabindex="0">Ficou com alguma dúvida?</h2>
+                    <details open data-reveal style="--i:0">
+                         <summary>Preciso agendar com antecedência?</summary>
+                         <p tabindex="0">Sim! Para garantir seu horário, recomendamos que o agendamento seja feito com
+                              antecedência. Assim conseguimos organizar tudo com carinho para te atender da melhor
+                              forma.</p>
+                    </details>
+                    <details open data-reveal style="--i:1">
+                         <summary>Posso reagendar ou cancelar?</summary>
+                         <p tabindex="0">Sim! Você pode reagendar ou cancelar seu horário. Pedimos apenas que nos avise
+                              com antecedência para conseguirmos organizar a agenda e disponibilizar o horário para
+                              outra cliente.</p>
+                    </details>
+               </div>
+          </section>
+          <section id="sobre-acessibilidade" aria-labelledby="a11y-title">
+               <div class="wrap">
+                    <details>
+                         <summary id="a11y-title">Acessibilidade e privacidade neste site</summary>
+                         <p tabindex="0">Use o botão Acessibilidade, antes do menu, para ajustar o tamanho do texto, a
+                              fonte, o contraste e as cores. Você pode navegar com Tab e Shift+Tab, ativar botões com
+                              Enter ou Espaço. As preferências visuais são salvas
+                              somente neste navegador.</p>
+                         <p tabindex="0">O VLibras oferece tradução automática para Libras. O Google Maps e o VLibras
+                              são serviços externos e dependem de conexão. Os links para Instagram e Google Maps abrem
+                              em nova aba.</p>
+                         <p tabindex="0">O formulário prepara uma mensagem com seu nome, atendimento e data de preferência. Você revisa e envia a solicitação no WhatsApp do Studio Calê.</p>
+                    </details>
+               </div>
+          </section>
+     </main>
+     <footer class="footer">
+          <img class="brand-flower" src="images/flower.png" alt="" aria-hidden="true" loading="lazy">
+          <div class="wrap footer-grid">
+               <div>
+                    <img class="footer-logo" src="images/logo-cream.png" alt="Studio Calê — Beleza e Bem-estar"
+                         loading="lazy" tabindex="0">
+                    <p tabindex="0">Beleza &amp; Bem-estar</p>
+                    <small>Gonzaga · Santos</small>
+               </div>
+               <div>
+                    <a href="#profissionais">Conheça as profissionais</a>
+                    <br>
+                    <a href="#sobre-acessibilidade">Acessibilidade e privacidade</a>
+                    <br>
+                    <a href="#inicio">Voltar ao início ↑</a>
+               </div>
+               <div>
+                    <a href="https://www.instagram.com/studiocale.beleza/" target="_blank"
+                         rel="noopener noreferrer">Instagram do Studio Calê<span class="sr-only"> — abre em nova
+                              aba</span>
+                    </a>
+               </div>
+          </div>
+     </footer>
+     <dialog id="booking" aria-labelledby="booking-title">
+          <div class="dialog-body">
+               <h2 id="booking-title">Consultar disponibilidade</h2>
+               <form id="booking-form">
+                    <label class="field">Seu nome<input name="nome" type="text" autocomplete="given-name" required maxlength="80" autofocus></label>
+                    <label class="field">Tipo de atendimento
+                         <select name="atendimento" required>
+                              <option value="">Selecione uma opção</option>
+                              <option value="fazer as unhas">Unhas</option>
+                              <option value="agendar um atendimento de cabelo">Cabelo</option>
+                              <option value="agendar um atendimento de cabelo e unhas">Cabelo e unhas</option>
+                              <option value="agendar uma sessão de terapia capilar">Terapia capilar</option>
+                         </select>
+                    </label>
+                    <label class="field">Data de preferência<input type="date" name="data" required></label>
+                    <div class="form-buttons">
+                         <button type="submit" class="btn">Continuar no WhatsApp</button>
+                         <button type="button" id="close-booking">Cancelar</button>
+                    </div>
+               </form>
+               <a id="booking-link" target="_blank" rel="noopener noreferrer" hidden>Abrir mensagem no WhatsApp</a>
+          </div>
+     </dialog>
+     <p id="announcer" role="status" class="sr-only">
+     </p>
+     <noscript>
+          <p class="wrap">O conteúdo e os links continuam disponíveis. Ative o JavaScript para utilizar as preferências de acessibilidade. Você também pode entrar em contato pelo Instagram do Studio Calê.</p>
+     </noscript>
+     <script src="script.js" defer>
+     </script>
+     <script src="motion.js" defer>
+     </script>
+</body>
+
+</html>
